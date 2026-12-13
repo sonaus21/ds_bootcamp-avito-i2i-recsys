@@ -1,0 +1,8 @@
+/personal/
+/seed_location/
+/data/
+/sample/
+/duckdb_tmp/
+__pycache__/
+*.partial
+*.parquet
